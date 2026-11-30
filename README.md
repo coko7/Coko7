@@ -20,21 +20,21 @@ I love working in Linux and the terminal is where I spend most of my time.
 
 #### 👷 My active projects
 
-- [coko7/Coko7](https://github.com/coko7/Coko7) - ✨ Personal README (1 day ago)
-- [coko7/nbi](https://github.com/coko7/nbi) - 🐦 Ratatui TUI for the NetBird VPN client, with a Waybar module (4 days ago)
-- [coko7/archy-factory](https://github.com/coko7/archy-factory) - 🏗️ Automated Arch Linux install factory — spin up VMs and bootstrap unattended archinstall setups via a one-line curl script. (5 days ago)
+- [coko7/aot-v2](https://github.com/coko7/aot-v2) - 🎄 Advent-calendar photo game: a new picture unlocks every December day. Guess the local time it was taken, and closer guesses score more points. Built in Rust with axum, askama and SQLite. (1 day ago)
+- [coko7/Coko7](https://github.com/coko7/Coko7) - ✨ Personal README (2 days ago)
+- [coko7/nbi](https://github.com/coko7/nbi) - 🐦 Ratatui TUI for the NetBird VPN client, with a Waybar module (5 days ago)
 
 #### 🌱 My latest projects
 
+- [coko7/aot-v2](https://github.com/coko7/aot-v2) - 🎄 Advent-calendar photo game: a new picture unlocks every December day. Guess the local time it was taken, and closer guesses score more points. Built in Rust with axum, askama and SQLite.
 - [coko7/nbi](https://github.com/coko7/nbi) - 🐦 Ratatui TUI for the NetBird VPN client, with a Waybar module
 - [coko7/revoltui](https://github.com/coko7/revoltui) - ✊ Unofficial terminal UI for https://manifsendirect.fr — browse ongoing and upcoming protests, strikes and blockades in France.
-- [coko7/osomty](https://github.com/coko7/osomty) - 🗺️ Terminal map browser for OpenStreetMap.
 
 #### ⭐ Recent Stars
 
-- [leohenon/opengh](https://github.com/leohenon/opengh) - A terminal app for GitHub that feels like opening a repo in your browser. (1 day ago)
-- [KDE/kdeconnect-kde](https://github.com/KDE/kdeconnect-kde) - Multi-platform app that allows your devices to communicate (2 days ago)
-- [ast-grep/ast-grep](https://github.com/ast-grep/ast-grep) - ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust (3 days ago)
+- [leohenon/opengh](https://github.com/leohenon/opengh) - A terminal app for GitHub that feels like opening a repo in your browser. (2 days ago)
+- [KDE/kdeconnect-kde](https://github.com/KDE/kdeconnect-kde) - Multi-platform app that allows your devices to communicate (3 days ago)
+- [ast-grep/ast-grep](https://github.com/ast-grep/ast-grep) - ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust (4 days ago)
 
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/Coko7/Coko7/snake/github-contribution-grid-snake-dark.svg">
