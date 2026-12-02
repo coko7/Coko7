@@ -20,9 +20,9 @@ I love working in Linux and the terminal is where I spend most of my time.
 
 #### 👷 My active projects
 
-- [coko7/aot-v2](https://github.com/coko7/aot-v2) - 🎄 Advent-calendar photo game: a new picture unlocks every December day. Guess the local time it was taken, and closer guesses score more points. Built in Rust with axum, askama and SQLite. (1 day ago)
-- [coko7/Coko7](https://github.com/coko7/Coko7) - ✨ Personal README (3 days ago)
-- [coko7/nbi](https://github.com/coko7/nbi) - 🐦 Ratatui TUI for the NetBird VPN client, with a Waybar module (6 days ago)
+- [coko7/aot-v2](https://github.com/coko7/aot-v2) - 🎄 Advent-calendar photo game: a new picture unlocks every December day. Guess the local time it was taken, and closer guesses score more points. Built in Rust with axum, askama and SQLite. (today)
+- [coko7/Coko7](https://github.com/coko7/Coko7) - ✨ Personal README (4 days ago)
+- [coko7/nbi](https://github.com/coko7/nbi) - 🐦 Ratatui TUI for the NetBird VPN client, with a Waybar module (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -32,9 +32,9 @@ I love working in Linux and the terminal is where I spend most of my time.
 
 #### ⭐ Recent Stars
 
-- [leohenon/opengh](https://github.com/leohenon/opengh) - A TUI for GitHub that feels like opening a repo in your browser. (3 days ago)
-- [KDE/kdeconnect-kde](https://github.com/KDE/kdeconnect-kde) - Multi-platform app that allows your devices to communicate (4 days ago)
-- [ast-grep/ast-grep](https://github.com/ast-grep/ast-grep) - ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust (5 days ago)
+- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) - ⚡️A native, local-first alternative to Logitech Options&#43;, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID&#43;&#43;. No account, no telemetry. (today)
+- [leohenon/opengh](https://github.com/leohenon/opengh) - A TUI for GitHub that feels like opening a repo in your browser. (4 days ago)
+- [KDE/kdeconnect-kde](https://github.com/KDE/kdeconnect-kde) - Multi-platform app that allows your devices to communicate (5 days ago)
 
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/Coko7/Coko7/snake/github-contribution-grid-snake-dark.svg">
