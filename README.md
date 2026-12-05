@@ -21,7 +21,7 @@ I love working in Linux and the terminal is where I spend most of my time.
 #### 👷 My active projects
 
 - [coko7/aot-v2](https://github.com/coko7/aot-v2) - 🎄 Advent-calendar photo game: a new picture unlocks every December day. Guess the local time it was taken, and closer guesses score more points. Built in Rust with axum, askama and SQLite. (1 day ago)
-- [coko7/Coko7](https://github.com/coko7/Coko7) - ✨ Personal README (6 days ago)
+- [coko7/Coko7](https://github.com/coko7/Coko7) - ✨ Personal README (1 week ago)
 - [coko7/nbi](https://github.com/coko7/nbi) - 🐦 Ratatui TUI for the NetBird VPN client, with a Waybar module (1 week ago)
 
 #### 🌱 My latest projects
@@ -32,9 +32,9 @@ I love working in Linux and the terminal is where I spend most of my time.
 
 #### ⭐ Recent Stars
 
-- [nager/Nager.Date](https://github.com/nager/Nager.Date) - Easily access public holidays for 200&#43; countries via .NET, REST API, Docker, or NuGet for online and offline use. (1 day ago)
-- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) - ⚡️A native, local-first alternative to Logitech Options&#43;, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID&#43;&#43;. No account, no telemetry. (2 days ago)
-- [leohenon/opengh](https://github.com/leohenon/opengh) - A TUI for GitHub that feels like opening a repo in your browser. (6 days ago)
+- [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) - Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine. (1 day ago)
+- [nager/Nager.Date](https://github.com/nager/Nager.Date) - Easily access public holidays for 200&#43; countries via .NET, REST API, Docker, or NuGet for online and offline use. (2 days ago)
+- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) - ⚡️A native, local-first alternative to Logitech Options&#43;, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID&#43;&#43;. No account, no telemetry. (3 days ago)
 
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/Coko7/Coko7/snake/github-contribution-grid-snake-dark.svg">
