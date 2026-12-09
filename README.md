@@ -20,9 +20,9 @@ I love working in Linux and the terminal is where I spend most of my time.
 
 #### 👷 My active projects
 
-- [coko7/aot-v2](https://github.com/coko7/aot-v2) - 🎄 Advent-calendar photo game: a new picture unlocks every December day. Guess the local time it was taken, and closer guesses score more points. Built in Rust with axum, askama and SQLite. (2 days ago)
-- [coko7/scripts](https://github.com/coko7/scripts) - 🛠️ My personal collection of shell scripts I rely on everyday. (2 days ago)
-- [coko7/Coko7](https://github.com/coko7/Coko7) - ✨ Personal README (1 week ago)
+- [coko7/fwin](https://github.com/coko7/fwin) - 🤬 A handy script to &#34;fix&#34; Windows by installing decent CLIs and apps (1 day ago)
+- [coko7/scripts](https://github.com/coko7/scripts) - 🛠️ My personal collection of shell scripts I rely on everyday. (1 day ago)
+- [coko7/aot-v2](https://github.com/coko7/aot-v2) - 🎄 Advent-calendar photo game: a new picture unlocks every December day. Guess the local time it was taken, and closer guesses score more points. Built in Rust with axum, askama and SQLite. (1 day ago)
 
 #### 🌱 My latest projects
 
@@ -32,9 +32,9 @@ I love working in Linux and the terminal is where I spend most of my time.
 
 #### ⭐ Recent Stars
 
-- [zellij-org/awesome-zellij](https://github.com/zellij-org/awesome-zellij) -  A list of awesome resources for zellij (2 days ago)
-- [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) - Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine. (4 days ago)
-- [nager/Nager.Date](https://github.com/nager/Nager.Date) - Easily access public holidays for 200&#43; countries via .NET, REST API, Docker, or NuGet for online and offline use. (5 days ago)
+- [zellij-org/awesome-zellij](https://github.com/zellij-org/awesome-zellij) -  A list of awesome resources for zellij (3 days ago)
+- [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) - Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine. (5 days ago)
+- [nager/Nager.Date](https://github.com/nager/Nager.Date) - Easily access public holidays for 200&#43; countries via .NET, REST API, Docker, or NuGet for online and offline use. (6 days ago)
 
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/Coko7/Coko7/snake/github-contribution-grid-snake-dark.svg">
