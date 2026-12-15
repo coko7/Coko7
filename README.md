@@ -20,9 +20,9 @@ I love working in Linux and the terminal is where I spend most of my time.
 
 #### 👷 My active projects
 
-- [coko7/aot-v2](https://github.com/coko7/aot-v2) - 🎄 Advent-calendar photo game: a new picture unlocks every December day. Guess the local time it was taken, and closer guesses score more points. Built in Rust with axum, askama and SQLite. (2 days ago)
-- [coko7/portfolio](https://github.com/coko7/portfolio) - ✨ Source code for my static portfolio website (2 days ago)
-- [coko7/latuicon](https://github.com/coko7/latuicon) - 😴 TUI icon picker (emojis / kaomojis / unicode / nerd fonts) ripped from late.sh (3 days ago)
+- [coko7/memonde](https://github.com/coko7/memonde) - 🌍 Guess the maximum number of countries in the limited time. (1 day ago)
+- [coko7/inumaki](https://github.com/coko7/inumaki) - 🗣️ Control your Linux desktop with your voice, fully offline. (1 day ago)
+- [coko7/aot-v2](https://github.com/coko7/aot-v2) - 🎄 Advent-calendar photo game: a new picture unlocks every December day. Guess the local time it was taken, and closer guesses score more points. Built in Rust with axum, askama and SQLite. (3 days ago)
 
 #### 🌱 My latest projects
 
@@ -32,9 +32,9 @@ I love working in Linux and the terminal is where I spend most of my time.
 
 #### ⭐ Recent Stars
 
+- [dwmkerr/whatsapp.nvim](https://github.com/dwmkerr/whatsapp.nvim) - WhatsApp in Neovim. First version was written by hand in less than 200 bytes of Bash. (1 day ago)
 - [zellij-org/awesome-zellij](https://github.com/zellij-org/awesome-zellij) -  A list of awesome resources for zellij (1 week ago)
 - [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) - Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine. (1 week ago)
-- [nager/Nager.Date](https://github.com/nager/Nager.Date) - Easily access public holidays for 200&#43; countries via .NET, REST API, Docker, or NuGet for online and offline use. (1 week ago)
 
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/Coko7/Coko7/snake/github-contribution-grid-snake-dark.svg">
