@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Coko&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 200, Total Commits  (last year) : 875, Total PRs: 137, Total Issues: 46, Contributed to (last year): 26</desc>
+        <desc id="descId">Total Stars Earned: 200, Total Commits  (last year) : 875, Total PRs: 137, Total Issues: 46, Contributed to (last year): 25</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 40.37823266201683;
+        stroke-dashoffset: 40.3126187803629;
       }
     }
   
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >26</text>
+      >25</text>
     </g>
   </g>
     </svg>
