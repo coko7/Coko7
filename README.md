@@ -20,9 +20,9 @@ I love working in Linux and the terminal is where I spend most of my time.
 
 #### 👷 My active projects
 
-- [coko7/aot-v2](https://github.com/coko7/aot-v2) - 🎄 Advent-calendar photo game: a new picture unlocks every December day. Guess the local time it was taken, and closer guesses score more points. Built in Rust with axum, askama and SQLite. (2 days ago)
-- [coko7/scripts](https://github.com/coko7/scripts) - 🛠️ My personal collection of shell scripts I rely on everyday. (3 days ago)
-- [coko7/memonde](https://github.com/coko7/memonde) - 🌍 Guess the maximum number of countries in the limited time. (4 days ago)
+- [coko7/fwin](https://github.com/coko7/fwin) - 🤬 A handy script to &#34;fix&#34; Windows by installing decent CLIs and apps (1 day ago)
+- [coko7/memonde](https://github.com/coko7/memonde) - 🌍 Guess the maximum number of countries in the limited time. (1 day ago)
+- [coko7/aot-v2](https://github.com/coko7/aot-v2) - 🎄 Advent-calendar photo game: a new picture unlocks every December day. Guess the local time it was taken, and closer guesses score more points. Built in Rust with axum, askama and SQLite. (3 days ago)
 
 #### 🌱 My latest projects
 
@@ -32,9 +32,9 @@ I love working in Linux and the terminal is where I spend most of my time.
 
 #### ⭐ Recent Stars
 
-- [oakwarrior/DeathAndTaxes](https://github.com/oakwarrior/DeathAndTaxes) - The source code for Placeholder Gameworks&#39; debut title &#34;Death and Taxes&#34;, of which I did the coding. (1 day ago)
-- [orhun/agendelion](https://github.com/orhun/agendelion) - Manage your agent sessions on an interactive 3D dandelion flower 🌼 (2 days ago)
-- [orhun/ratspace](https://github.com/orhun/ratspace) - Your terminals and apps, together in one space 🐀🌌 (3 days ago)
+- [oakwarrior/DeathAndTaxes](https://github.com/oakwarrior/DeathAndTaxes) - The source code for Placeholder Gameworks&#39; debut title &#34;Death and Taxes&#34;, of which I did the coding. (2 days ago)
+- [orhun/agendelion](https://github.com/orhun/agendelion) - Manage your agent sessions on an interactive 3D dandelion flower 🌼 (3 days ago)
+- [orhun/ratspace](https://github.com/orhun/ratspace) - Your terminals and apps, together in one space 🐀🌌 (4 days ago)
 
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/Coko7/Coko7/snake/github-contribution-grid-snake-dark.svg">
